@@ -23,6 +23,4 @@ I'm passionate about programming, software development, and exploring technology
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=debrupsen&show_icons=true&hide_border=true&theme=transparent)
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving every day.\</i>
-\</p>
+
